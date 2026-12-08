@@ -338,6 +338,34 @@
                  "y":14.0269116471316
                 }, 
                 {
+                 "height":64,
+                 "id":20,
+                 "name":"whiteboard",
+                 "opacity":1,
+                 "properties":[
+                        {
+                         "name":"openWebsite",
+                         "type":"string",
+                         "value":"https://wbo.ophir.dev/boards/adambenyahia-office-memos"
+                        }, 
+                        {
+                         "name":"openWebsiteTrigger",
+                         "type":"string",
+                         "value":"onaction"
+                        }, 
+                        {
+                         "name":"openWebsiteTriggerMessage",
+                         "type":"string",
+                         "value":"Press SPACE to open the shared whiteboard"
+                        }],
+                 "rotation":0,
+                 "type":"area",
+                 "visible":true,
+                 "width":96,
+                 "x":800,
+                 "y":96
+                }, 
+                {
                  "height":128,
                  "id":13,
                  "name":"jitsiChillZone",
@@ -369,24 +397,6 @@
                  "width":192,
                  "x":32,
                  "y":96
-                }, 
-                {
-                 "height":128,
-                 "id":14,
-                 "name":"silentZone",
-                 "opacity":1,
-                 "properties":[
-                        {
-                         "name":"silent",
-                         "type":"bool",
-                         "value":true
-                        }],
-                 "rotation":0,
-                 "type":"area",
-                 "visible":true,
-                 "width":224,
-                 "x":640,
-                 "y":544
                 }, 
                 {
                  "height":224,
@@ -550,7 +560,7 @@
          "y":0
         }],
  "nextlayerid":63,
- "nextobjectid":20,
+ "nextobjectid":21,
  "orientation":"orthogonal",
  "properties":[
         {
